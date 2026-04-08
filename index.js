@@ -47,7 +47,7 @@ const app = express();
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://product-client-omega.vercel.app"
+  "https://product-client-1-6hlr.vercel.app/"
 ];
 
 app.use(
